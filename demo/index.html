@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ODD — Culture, Differently.</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #160D24;
+      color: #fff;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 7%;
+      border-bottom: 1px solid #ffffff22;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -2px;
+    }
+
+    nav { display: flex; gap: 28px; }
+    nav a {
+      color: #d9c9ed;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .hero {
+      padding: 110px 7% 90px;
+      background:
+        radial-gradient(ellipse at 75% 40%, #8513a888, transparent 45%),
+        radial-gradient(ellipse at 20% 90%, #3324b977, transparent 40%);
+    }
+
+    .eyebrow {
+      color: #C9A5E8;
+      letter-spacing: 4px;
+      font-size: 12px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(64px, 11vw, 150px);
+      line-height: .9;
+      letter-spacing: -9px;
+      max-width: 950px;
+    }
+
+    h1 span {
+      color: #C51A9B;
+      text-shadow: 0 0 35px #C51A9B88;
+    }
+
+    .description {
+      color: #d4c5e5;
+      max-width: 420px;
+      line-height: 1.8;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 15px 25px;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+      background: linear-gradient(110deg, #8513A8, #C51A9B, #3324B9);
+      box-shadow: 0 0 25px #8513a855;
+    }
+
+    .section { padding: 65px 7%; }
+
+    .section h2 {
+      font-size: 38px;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      min-height: 230px;
+      padding: 24px;
+      border: 1px solid #ffffff20;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #40105f, #21132f);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      transition: .25s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      border-color: #C51A9B;
+      box-shadow: 0 10px 35px #8513a833;
+    }
+
+    .card small { color: #C9A5E8; letter-spacing: 2px; }
+    .card h3 { font-size: 25px; margin-top: 10px; }
+
+    .obscura {
+      margin: 30px 7% 80px;
+      padding: 65px;
+      border-radius: 22px;
+      background: linear-gradient(120deg, #8513A8, #40105F, #3324B9);
+    }
+
+    .obscura h2 { font-size: clamp(38px, 7vw, 75px); }
+    .obscura p { margin-top: 15px; color: #eee0ff; }
+
+    footer {
+      padding: 30px 7%;
+      color: #a997bc;
+      border-top: 1px solid #ffffff22;
+      font-size: 12px;
+    }
+
+    @media (max-width: 700px) {
+      header { flex-wrap: wrap; gap: 18px; }
+      nav { gap: 14px; flex-wrap: wrap; }
+      h1 { letter-spacing: -4px; }
+      .cards { grid-template-columns: 1fr; }
+      .obscura { padding: 35px 25px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ODD.</div>
+    <nav>
+      <a href="#">Discover</a>
+      <a href="#">Explore</a>
+      <a href="#">Obscura</a>
+      <a href="#">Collection</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A CREATIVE CULTURE PLATFORM</p>
+      <h1>CULTURE,<br><span>DIFFERENTLY.</span></h1>
+      <p class="description">
+        A space for art, design and alternative culture.
+        Discover the ideas and creators beyond the ordinary.
+      </p>
+      <a class="button" href="#latest">Explore Now ↗</a>
+    </section>
+
+    <section class="section" id="latest">
+      <h2>Latest Finds.</h2>
+      <div class="cards">
+        <article class="card">
+          <small>ART / 001</small>
+          <h3>Untitled Study</h3>
+          <p>A. Studio</p>
+        </article>
+        <article class="card">
+          <small>DESIGN / 002</small>
+          <h3>New Forms</h3>
+          <p>Noma</p>
+        </article>
+        <article class="card">
+          <small>MUSIC / 003</small>
+          <h3>Night Frequency</h3>
+          <p>Unknown Artist</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="obscura">
+      <p class="eyebrow">ODD PRESENTS</p>
+      <h2>OBSCURA.</h2>
+      <p>Discover the unseen. Find what others overlook.</p>
+    </section>
+  </main>
+
+  <footer>ODD — CULTURE, DIFFERENTLY. © 2026</footer>
+</body>
+</html>
