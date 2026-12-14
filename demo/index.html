@@ -121,10 +121,36 @@
       border-radius: 22px;
       background: linear-gradient(120deg, #8513A8, #40105F, #3324B9);
     }
+.obscura-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
 
-    .obscura h2 { font-size: clamp(38px, 7vw, 75px); }
-    .obscura p { margin-top: 15px; color: #eee0ff; }
+.obscura-cards .card {
+  min-height: 210px;
+  padding: 30px;
+  background: linear-gradient(145deg, #8513A8, #40105F, #160D24);
+  border: 1px solid #C9A5E8;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
 
+.obscura-cards .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 35px #C51A9B66;
+  border-color: #E000A0;
+}
+
+.obscura-cards h3 {
+  color: white;
+  margin: 18px 0 10px;
+}
+
+.obscura-cards p {
+  color: #C9A5E8;
+}
     footer {
       padding: 30px 7%;
       color: #a997bc;
@@ -133,12 +159,16 @@
     }
 
     @media (max-width: 700px) {
-      header { flex-wrap: wrap; gap: 18px; }
-      nav { gap: 14px; flex-wrap: wrap; }
-      h1 { letter-spacing: -4px; }
-      .cards { grid-template-columns: 1fr; }
-      .obscura { padding: 35px 25px; }
-    }
+  header { flex-wrap: wrap; gap: 18px; }
+  nav { gap: 14px; flex-wrap: wrap; }
+  h1 { letter-spacing: -4px; }
+  .cards { grid-template-columns: 1fr; }
+  .obscura { padding: 35px 25px; }
+
+  .obscura-cards {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 <body>
